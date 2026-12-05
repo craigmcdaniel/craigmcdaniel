@@ -10,12 +10,20 @@ I explore how open-source software, commodity hardware and reproducible engineer
 
 | Project | Research focus | Technologies |
 | --- | --- | --- |
-| [**OSIRIS — PCAP Analytics**](https://github.com/craigmcdaniel/PCAP-Analytics) | On-demand network investigation, from capture-level analytics to original Wireshark frames | Python, TShark, Wireshark, DuckDB, Grafana, Prometheus, Elasticsearch, Kibana, Docker Compose |
+| [**OSIRIS — PCAP Analytics**](https://github.com/craigmcdaniel/PCAP-Analytics) (formerly THOTH PCAP Analytics) | On-demand network investigation, from capture-level analytics to original Wireshark frames | Python, TShark, Wireshark, DuckDB, Grafana, Prometheus, Elasticsearch, Kibana, Docker Compose |
 | [**DERP — Rememory Protocol**](https://github.com/craigmcdaniel/Derived-Entropic-Rememory-Protocol) | Evidence-driven research, versioned knowledge and cross-session AI engineering continuity | Obsidian, Markdown, Git, Python, AI-assisted workflows |
 | [**THOTH Weather**](https://github.com/craigmcdaniel/weather) | Reusable containerized observability appliance with a live weather reference workload | Python, Docker Compose, Linux, Prometheus, PromQL, Grafana, NWS API |
-| [**NYAAI-DOYA — YOLO26 Surveillance**](https://github.com/craigmcdaniel/YOLO26-Surveillance) | Experimental ONNX output-channel selection and object-detection integration | YOLO26, ONNX, Python, DirectML, Blue Iris, CodeProject.AI |
+| [**NYAAI-DOYA — YOLO26 Surveillance**](https://github.com/craigmcdaniel/YOLO26-Surveillance) | *Not Your Average AI — Detect Once, You Are.* Experimental ONNX output-channel selection and object-detection integration | YOLO26, ONNX, Python, DirectML, Blue Iris, CodeProject.AI |
 
-These are independent research projects. Each repository documents its own validation results, limitations and development status.
+These are independent research projects. Each repository documents its own validation results, limitations and development status. THOTH Weather is the original observability appliance; the THOTH virtual machine below is a separate lab host.
+
+### Featured research result: from 37,858 packets to two original frames
+
+OSIRIS isolated a **12.017 ms HTTP transaction** from a 37,858-packet capture. The request and response, frames 17168 and 17171, were verified against the original capture in Wireshark.
+
+[<img src="https://raw.githubusercontent.com/craigmcdaniel/PCAP-Analytics/8a7caff977e8701da440bf067ec0c4c2199b071b/docs/screenshots/08-wireshark-verification.png" alt="Wireshark verification of the original request and response frames" width="680">](https://github.com/craigmcdaniel/PCAP-Analytics#4-return-to-the-original-packet-evidence)
+
+[Explore the full capture-to-frame investigation](https://github.com/craigmcdaniel/PCAP-Analytics#from-37858-packets-to-two-original-frames).
 
 ## Development environment
 
