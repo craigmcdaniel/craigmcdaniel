@@ -52,4 +52,4 @@ OSIRIS PCAP Analytics is one practical application of this methodology: determin
 
 ---
 
-*Lansing, Michigan, Earth, Alpha Quadrant.*
+* Earth, Alpha Quadrant.*
