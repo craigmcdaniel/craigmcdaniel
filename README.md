@@ -1,5 +1,10 @@
 # Craig McDaniel
 
+### [Visit my technical portfolio — craigmcdaniel.github.io](https://craigmcdaniel.github.io/)
+
+Explore featured research, including the Serenity → Osiris → OpenSearch → Serenity analytical workflow.
+
+
 **IT professional · Software developer · Independent researcher**
 
 *Cybersecurity, network intelligence, AI-assisted engineering, and the art of asking "What if?"*
