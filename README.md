@@ -12,7 +12,6 @@ I explore how open-source software, commodity hardware and reproducible engineer
 
 | Project | Research focus | Technologies |
 | --- | --- | --- |
-
 | [**OSIRIS — PCAP Analytics**](https://github.com/craigmcdaniel/PCAP-Analytics) (formerly THOTH PCAP Analytics) | On-demand network investigation, from capture-level analytics to original Wireshark frames | Python, TShark, Wireshark, DuckDB, Grafana, Prometheus, Elasticsearch, Kibana, Docker Compose |
 | [**DERP — Rememory Protocol**](https://github.com/craigmcdaniel/Derived-Entropic-Rememory-Protocol) | Evidence-driven research, versioned knowledge and cross-session AI engineering continuity | Obsidian, Markdown, Git, Python, AI-assisted workflows |
 | [**THOTH Weather**](https://github.com/craigmcdaniel/weather) | Reusable containerized observability appliance with a live weather reference workload | Python, Docker Compose, Linux, Prometheus, PromQL, Grafana, NWS API |
