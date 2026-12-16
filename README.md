@@ -8,7 +8,7 @@ I explore how open-source software, commodity hardware and reproducible engineer
 
 ## Active projects
 
-> The semester is over. Observability is taking a back burner while class is on break. Now we jump.
+
 
 | Project | Research focus | Technologies |
 | --- | --- | --- |
